@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Metro Septic Pros">
+  <rect width="64" height="64" rx="12" fill="#0b1d26"/>
+  <path d="M32 8c8 10 16 18.2 16 27.2C48 45.4 41 52 32 52S16 45.4 16 35.2C16 26.2 24 18 32 8z" fill="#64b41e"/>
+  <rect x="24" y="30" width="16" height="12" rx="2" fill="#ffffff"/>
+  <circle cx="28.5" cy="34.5" r="1.6" fill="#64b41e"/>
+  <circle cx="35.5" cy="34.5" r="1.6" fill="#64b41e"/>
+</svg>
